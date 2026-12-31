@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-30T23:42:55Z",
+ "updated": "2026-12-31T02:07:06Z",
  "repo": "jhinpan/FlyDSL-lab",
  "runs": [
   {
@@ -25,11 +25,11 @@
    "branch": "main",
    "event": "push",
    "title": "[Dialect][Bugfix] Stop annotating grid bounds by default (#1688)",
-   "status": "queued",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "cancelled",
    "url": "https://github.com/jhinpan/FlyDSL-lab/actions/runs/52659937858",
    "created_at": "2026-12-30T02:05:50Z",
-   "updated_at": "2026-12-30T02:06:38Z",
+   "updated_at": "2026-12-31T02:06:39Z",
    "actor": "jhinpan",
    "jobs": []
   },
