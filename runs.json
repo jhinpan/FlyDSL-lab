@@ -1,8 +1,23 @@
 {
  "schema": 1,
- "updated": "2026-12-31T23:41:46Z",
+ "updated": "2027-01-01T07:07:51Z",
  "repo": "jhinpan/FlyDSL-lab",
  "runs": [
+  {
+   "run_id": 53064974630,
+   "pr": 1723,
+   "commit": "f034a1c7584e348c139322279f8b6ec902da2501",
+   "branch": "compiler/gfx950-mfma-pk-f32-coexec",
+   "event": "pull_request",
+   "title": "[LLVM][Perf] Unpack v_pk_*_f32 in gfx940/gfx950 MFMA scheduling regions before MachineScheduler",
+   "status": "queued",
+   "conclusion": null,
+   "url": "https://github.com/jhinpan/FlyDSL-lab/actions/runs/53064974630",
+   "created_at": "2027-01-01T00:51:17Z",
+   "updated_at": "2027-01-01T00:51:59Z",
+   "actor": "jhinpan",
+   "jobs": []
+  },
   {
    "run_id": 53056724991,
    "pr": null,
